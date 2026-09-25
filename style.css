@@ -1,1 +1,616 @@
-/* Estilos da página Arctic Monkeys — AM Tour 2026 */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #f5f5f5;
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px 10%;
+    background-color: rgba(13, 13, 13, 0.96);
+    border-bottom: 1px solid #242424;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: 900;
+    letter-spacing: 5px;
+    white-space: nowrap;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    color: #999;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 20px 60px;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("arctic-fundo.jpg") center center / cover no-repeat;
+    filter: blur(4px);
+    transform: scale(1.08);
+    z-index: 0;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(13, 13, 13, 0.94));
+    z-index: 1;
+}
+
+.hero-content,
+.soundwave {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    max-width: 1000px;
+}
+
+.tour-label {
+    color: #8d8d8d;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 8px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(2.7rem, 7vw, 5.5rem);
+    font-weight: 900;
+    letter-spacing: 12px;
+    line-height: 1.05;
+    margin-bottom: 25px;
+    text-shadow: 0 0 25px rgba(255, 255, 255, 0.12);
+}
+
+.data-local {
+    font-size: 1rem;
+    color: #aaaaaa;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+    line-height: 1.7;
+}
+
+.btn-principal {
+    display: inline-block;
+    padding: 16px 35px;
+    background-color: #ffffff;
+    color: #0d0d0d;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    border: 1px solid #ffffff;
+    transition: 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: transparent;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
+}
+
+.soundwave {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 70px;
+    margin-top: 65px;
+}
+
+.soundwave span {
+    display: block;
+    width: 3px;
+    height: 35px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    animation: wave 1.2s infinite ease-in-out alternate;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+}
+
+.soundwave span:nth-child(even) {
+    height: 55px;
+    animation-delay: 0.4s;
+}
+
+.soundwave span:nth-child(3n) {
+    height: 25px;
+    animation-delay: 0.2s;
+}
+
+.soundwave span:nth-child(4n) {
+    height: 45px;
+    animation-delay: 0.6s;
+}
+
+.soundwave span:nth-child(5n) {
+    height: 65px;
+    animation-delay: 0.3s;
+}
+
+@keyframes wave {
+    0% {
+        transform: scaleY(0.2);
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: scaleY(1.2);
+        opacity: 1;
+    }
+}
+
+.sobre,
+.ingressos,
+.setlist-section {
+    padding: 110px 10%;
+}
+
+.titulo-pequeno {
+    text-align: center;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 7px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+h2 {
+    text-align: center;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    letter-spacing: 6px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.descricao-secao {
+    max-width: 650px;
+    margin: 0 auto 60px;
+    text-align: center;
+    color: #888;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.sobre-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    position: relative;
+    background-color: #141414;
+    border: 1px solid #242424;
+    padding: 45px 30px;
+    min-height: 230px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #666;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.numero-card {
+    display: block;
+    color: #444;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+.card h3 {
+    font-size: 1rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #888;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+.setlist-section {
+    background-color: #101010;
+}
+
+.setlist-container {
+    max-width: 700px;
+    margin: 60px auto 0;
+    display: flex;
+    justify-content: center;
+}
+
+.setlist-info {
+    width: 100%;
+}
+
+.lista-musicas {
+    list-style-position: inside;
+    color: #999;
+    font-size: 0.95rem;
+    line-height: 2.5;
+}
+
+.lista-musicas li {
+    border-bottom: 1px solid #202020;
+    transition: 0.3s;
+    padding-left: 5px;
+}
+
+.lista-musicas li:hover {
+    color: #ffffff;
+    padding-left: 12px;
+}
+
+.destaque-musica {
+    color: #ffffff;
+    font-weight: 800;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+}
+
+.tabela-ingressos {
+    max-width: 850px;
+    margin: 0 auto;
+    background-color: #141414;
+    border: 1px solid #242424;
+}
+
+.linha-tabela {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr auto;
+    align-items: center;
+    gap: 30px;
+    padding: 27px 30px;
+    border-bottom: 1px solid #242424;
+}
+
+.linha-tabela:last-child {
+    border-bottom: none;
+}
+
+.info-setor {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.setor {
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.descricao-setor {
+    color: #555;
+    font-size: 0.7rem;
+}
+
+.preco {
+    color: #999;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.btn-comprar {
+    display: inline-block;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 11px 23px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-comprar:hover {
+    background-color: #ffffff;
+    color: #0d0d0d;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.25);
+}
+
+.modal-falso {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.92);
+    padding: 20px;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.4s;
+    z-index: 2000;
+}
+
+.modal-falso:target {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-conteudo {
+    width: 100%;
+    max-width: 430px;
+    background-color: #141414;
+    border: 1px solid #555;
+    padding: 45px 35px;
+    text-align: center;
+}
+
+.modal-label {
+    display: block;
+    color: #555;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.modal-conteudo h3 {
+    color: #ffffff;
+    font-size: 1.4rem;
+    margin-bottom: 18px;
+}
+
+.modal-conteudo p {
+    color: #888;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+.btn-fechar {
+    display: inline-block;
+    margin-top: 30px;
+    border: 1px solid #555;
+    padding: 10px 25px;
+    color: #999;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn-fechar:hover {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+footer {
+    text-align: center;
+    padding: 55px 20px;
+    border-top: 1px solid #1f1f1f;
+    color: #555;
+    font-size: 0.7rem;
+    line-height: 1.8;
+}
+
+.footer-logo {
+    color: #777;
+    font-size: 0.8rem;
+    font-weight: 900;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 950px) {
+    .sobre-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    section {
+        scroll-margin-top: 135px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    .logo {
+        font-size: 1rem;
+        letter-spacing: 4px;
+    }
+
+    .navbar nav {
+        width: 100%;
+        gap: 5px 15px;
+    }
+
+    .navbar nav a {
+        margin: 0;
+        font-size: 0.65rem;
+    }
+
+    .hero {
+        min-height: 100vh;
+        padding: 150px 20px 60px;
+    }
+
+    .tour-label {
+        font-size: 0.6rem;
+        letter-spacing: 5px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+        letter-spacing: 6px;
+    }
+
+    .data-local {
+        font-size: 0.8rem;
+        line-height: 1.7;
+        max-width: 300px;
+        margin: 0 auto 35px;
+    }
+
+    .btn-principal {
+        padding: 14px 25px;
+        font-size: 0.7rem;
+    }
+
+    .soundwave {
+        margin-top: 50px;
+        transform: scale(0.85);
+    }
+
+    .sobre,
+    .ingressos,
+    .setlist-section {
+        padding: 75px 7%;
+    }
+
+    h2 {
+        letter-spacing: 4px;
+    }
+
+    .descricao-secao {
+        margin-bottom: 45px;
+        font-size: 0.82rem;
+    }
+
+    .sobre-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        min-height: auto;
+        padding: 35px 25px;
+    }
+
+    .setlist-container {
+        margin-top: 45px;
+    }
+
+    .lista-musicas {
+        width: 100%;
+        font-size: 0.82rem;
+        line-height: 2.2;
+    }
+
+    .linha-tabela {
+        grid-template-columns: 1fr;
+        gap: 17px;
+        text-align: center;
+        padding: 28px 20px;
+    }
+
+    .info-setor {
+        align-items: center;
+    }
+
+    .btn-comprar {
+        width: 100%;
+        padding: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar nav {
+        max-width: 350px;
+    }
+
+    .navbar nav a {
+        font-size: 0.6rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+        letter-spacing: 4px;
+    }
+
+    .titulo-pequeno {
+        letter-spacing: 5px;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+        letter-spacing: 3px;
+    }
+
+    .soundwave {
+        gap: 4px;
+    }
+
+    .modal-conteudo {
+        padding: 35px 25px;
+    }
+}
